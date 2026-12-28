@@ -1,0 +1,6 @@
+downloads/
+links.txt
+failed_links.txt
+downloaded.txt
+.directory
+__pycache__/
