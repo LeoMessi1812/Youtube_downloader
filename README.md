@@ -1,6 +1,6 @@
-# batchgrab
+# media-batch-downloader
 
-Download a whole list of videos or audio tracks in one go. batchgrab is a small command-line wrapper around [yt-dlp](https://github.com/yt-dlp/yt-dlp): put your links in a text file, answer three prompts, and it does the rest.
+Download a whole list of videos or audio tracks in one go. media-batch-downloader is a small command-line wrapper around [yt-dlp](https://github.com/yt-dlp/yt-dlp): put your links in a text file, answer three prompts, and it does the rest.
 
 ## Features
 
@@ -28,8 +28,8 @@ sudo pacman -S python yt-dlp ffmpeg aria2
 ## Quick start
 
 ```bash
-git clone https://github.com/LeoMessi1812/batchgrab.git
-cd batchgrab
+git clone https://github.com/LeoMessi1812/media-batch-downloader.git
+cd media-batch-downloader
 ```
 
 Create `links.txt` in that folder, one URL per line:
